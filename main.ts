@@ -1,11 +1,11 @@
-// Your Keys Locked Themselves Inside - One-Sentence Excuse (R2 challenger)
-// The keys explain themselves, in their own voice, in exactly one sentence.
+// Your Keys Locked Themselves Inside - One-Sentence Excuse (final slot)
+// The keys speak for themselves: one sentence, slightly guilty, demotion last.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse =
-  "At 7:12 we clicked the latch; at 7:13 landlord Vic signed our " +
-  "statement and made the spare in 4B tenant, so you're visiting hours.";
+  "We let Priya the dog walker in at 6:15 with the spare; by Friday " +
+  "her name was on the mailbox and yours was in pencil.";
 
 // Kit gate: entry.txt is UTF-8, 1-200 chars, one line, one sentence.
 const chars = [...excuse].length;
