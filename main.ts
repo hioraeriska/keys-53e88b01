@@ -1,5 +1,6 @@
 // Your Keys Locked Themselves Inside - One-Sentence Excuse (final slot)
 // The keys speak for themselves: one sentence, slightly guilty, demotion last.
+// Spare handed over at 6:15; by Friday the mailbox had already decided.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
